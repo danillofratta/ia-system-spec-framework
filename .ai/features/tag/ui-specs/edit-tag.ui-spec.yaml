@@ -1,0 +1,12 @@
+feature: edit-tag-ui
+version: 1.0.0
+
+screen:
+  name: EditTagPage
+  route: /app/tags/:id/edit
+  platform: ionic-angular
+
+behavior:
+  - load current tag by id
+  - patch form with current values
+  - submit updates via PUT

@@ -1,0 +1,26 @@
+feature: create-tag-ui
+version: 1.0.0
+
+screen:
+  name: CreateTagPage
+  route: /app/tags/new
+  platform: ionic-angular
+
+fields:
+  name:
+    type: text
+    required: true
+    maxLength: 60
+  color:
+    type: color
+  description:
+    type: textarea
+    maxLength: 200
+  isActive:
+    type: toggle
+    default: true
+
+api:
+  submit:
+    method: POST
+    path: /api/tags

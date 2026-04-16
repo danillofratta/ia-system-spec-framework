@@ -1,0 +1,9 @@
+examples:
+  - name: delete_fails_when_tag_is_in_use
+    input:
+      id: "33333333-3333-3333-3333-333333333333"
+    setup:
+      linkedEvents: 1
+    expected:
+      success: false
+      code: "TAG_IN_USE"

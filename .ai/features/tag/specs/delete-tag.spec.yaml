@@ -1,0 +1,14 @@
+feature: tag
+action: delete
+version: 1.0.0
+
+input:
+  id: guid
+
+rules:
+  - tag must exist
+  - delete is allowed only when tag is not linked to any event
+
+errors:
+  - TAG_NOT_FOUND
+  - TAG_IN_USE

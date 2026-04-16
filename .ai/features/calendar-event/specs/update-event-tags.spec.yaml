@@ -1,0 +1,18 @@
+feature: calendar-event
+action: update-tags
+version: 1.0.0
+
+input:
+  id: guid
+  tagIds: guid[]?
+
+rules:
+  - event must exist
+  - zero or more tags may be linked
+  - duplicate tag ids must be ignored
+  - all informed tag ids must exist
+  - updating tags replaces current tag set
+
+errors:
+  - EVENT_NOT_FOUND
+  - TAG_NOT_FOUND

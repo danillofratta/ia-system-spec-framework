@@ -1,0 +1,16 @@
+feature: tag-list-ui
+version: 1.0.0
+
+screen:
+  name: TagListPage
+  route: /app/tags
+  platform: ionic-angular
+
+filters:
+  - search
+
+behavior:
+  - load paged tags from API
+  - allow search filter
+  - allow previous and next page navigation
+  - show edit and delete actions

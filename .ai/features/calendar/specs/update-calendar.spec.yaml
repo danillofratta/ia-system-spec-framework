@@ -1,0 +1,21 @@
+feature: calendar
+action: update
+version: 1.0.0
+
+input:
+  id: guid
+  name: string
+  description: string?
+  isActive: bool
+
+rules:
+  - calendar must exist
+  - calendar name is required
+  - calendar name max length is 100
+  - calendar name must remain unique
+
+errors:
+  - CALENDAR_NOT_FOUND
+  - INVALID_NAME
+  - NAME_TOO_LONG
+  - DUPLICATE_CALENDAR_NAME

@@ -1,0 +1,14 @@
+feature: calendar
+action: delete
+version: 1.0.0
+
+input:
+  id: guid
+
+rules:
+  - calendar must exist
+  - delete is allowed only when no events are linked
+
+errors:
+  - CALENDAR_NOT_FOUND
+  - CALENDAR_HAS_EVENTS

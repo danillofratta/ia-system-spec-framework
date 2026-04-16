@@ -1,0 +1,74 @@
+feature: sample-feature
+action: create
+version: 1.0.0
+
+summary: >
+  Describe the feature briefly.
+
+implementation:
+  backend:
+    enabled: true
+    language: csharp
+    framework: dotnet8
+    create_solution_if_missing: true
+    solution_path: src/backend/SampleApp.sln
+    solution_name: SampleApp
+    root_namespace: SampleApp
+    projects:
+      - name: SampleApp.Api
+        type: webapi
+        path: src/backend/SampleApp.Api
+        references:
+          - SampleApp.Application
+          - SampleApp.Infrastructure
+          - SampleApp.Infrastructure.Database
+          - SampleApp.Contracts
+      - name: SampleApp.Application
+        type: classlib
+        path: src/backend/SampleApp.Application
+        references:
+          - SampleApp.Domain
+          - SampleApp.Contracts
+      - name: SampleApp.Domain
+        type: classlib
+        path: src/backend/SampleApp.Domain
+      - name: SampleApp.Infrastructure
+        type: classlib
+        path: src/backend/SampleApp.Infrastructure
+        references:
+          - SampleApp.Application
+          - SampleApp.Domain
+          - SampleApp.Contracts
+      - name: SampleApp.Infrastructure.Database
+        type: classlib
+        path: src/backend/SampleApp.Infrastructure.Database
+        references:
+          - SampleApp.Application
+          - SampleApp.Domain
+          - SampleApp.Infrastructure
+          - SampleApp.Contracts
+      - name: SampleApp.Contracts
+        type: classlib
+        path: src/backend/SampleApp.Contracts
+  frontend:
+    enabled: true
+    language: typescript
+    framework: angular-ionic
+    create_app_if_missing: true
+    workspace_path: src/frontend/ontime-app
+    app_name: ontime-app
+    package_manager: npm
+    routing: true
+    style: scss
+    feature_root: src/frontend/ontime-app/src/app/features
+    shared_root: src/frontend/ontime-app/src/app/shared
+    core_root: src/frontend/ontime-app/src/app/core
+
+input:
+  sampleField: string
+
+rules:
+  - sample rule
+
+errors:
+  - SAMPLE_ERROR

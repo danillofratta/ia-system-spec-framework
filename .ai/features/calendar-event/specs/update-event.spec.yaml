@@ -1,0 +1,26 @@
+feature: calendar-event
+action: update
+version: 1.0.0
+
+input:
+  id: guid
+  calendarId: guid
+  title: string
+  eventDate: date
+  tagIds: guid[]?
+
+rules:
+  - event must exist
+  - title is required
+  - title max length is 150
+  - selected calendar must exist
+  - all informed tag ids must exist
+  - duplicate tag ids must be ignored
+  - updating event replaces current tag set
+
+errors:
+  - EVENT_NOT_FOUND
+  - INVALID_TITLE
+  - TITLE_TOO_LONG
+  - CALENDAR_NOT_FOUND
+  - TAG_NOT_FOUND

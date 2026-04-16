@@ -1,0 +1,9 @@
+examples:
+  - name: delete_fails_when_events_exist
+    input:
+      id: "11111111-1111-1111-1111-111111111111"
+    setup:
+      linkedEvents: 1
+    expected:
+      success: false
+      code: "CALENDAR_HAS_EVENTS"

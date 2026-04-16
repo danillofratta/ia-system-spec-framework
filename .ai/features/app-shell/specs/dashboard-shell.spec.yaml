@@ -1,0 +1,9 @@
+feature: dashboard-shell
+version: 1.0.0
+
+summary: >
+  Provides the authenticated shell layout that hosts feature routes.
+
+rules:
+  - shell owns layout only
+  - shell must not contain feature business logic

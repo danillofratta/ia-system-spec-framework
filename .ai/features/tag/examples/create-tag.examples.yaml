@@ -1,0 +1,15 @@
+examples:
+  - name: create_success
+    input:
+      name: "Urgent"
+      color: "#ff0000"
+    expected:
+      success: true
+
+  - name: invalid_color
+    input:
+      name: "Urgent"
+      color: "red"
+    expected:
+      success: false
+      code: "INVALID_COLOR"

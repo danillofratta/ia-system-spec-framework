@@ -1,0 +1,18 @@
+examples:
+  - name: create_success
+    input:
+      name: "Work"
+      description: "Main calendar"
+      isActive: true
+    expected:
+      success: true
+
+  - name: duplicate_name
+    input:
+      name: "Work"
+    setup:
+      existingCalendar:
+        name: "Work"
+    expected:
+      success: false
+      code: "DUPLICATE_CALENDAR_NAME"

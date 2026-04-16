@@ -1,0 +1,22 @@
+feature: dashboard-shell-ui
+version: 1.0.0
+
+screen:
+  name: DashboardShell
+  route: /app
+  platform: ionic-angular
+
+menu:
+  items:
+    - id: events
+      label: Events
+      icon: calendar-number-outline
+      route: /app/events
+    - id: calendars
+      label: Calendars
+      icon: calendar-outline
+      route: /app/calendars
+    - id: tags
+      label: Tags
+      icon: pricetags-outline
+      route: /app/tags

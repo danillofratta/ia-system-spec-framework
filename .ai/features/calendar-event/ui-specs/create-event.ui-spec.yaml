@@ -1,0 +1,28 @@
+feature: create-event-ui
+version: 1.0.0
+
+screen:
+  name: CreateEventPage
+  route: /app/events/new
+  platform: ionic-angular
+
+fields:
+  calendarId:
+    type: select
+    required: true
+    dataSource: /api/calendars
+  title:
+    type: text
+    required: true
+    maxLength: 150
+  eventDate:
+    type: date
+    required: true
+  tagIds:
+    type: multi-select
+    dataSource: /api/tags
+
+api:
+  submit:
+    method: POST
+    path: /api/calendar-events

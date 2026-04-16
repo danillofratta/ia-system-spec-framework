@@ -1,0 +1,13 @@
+feature: edit-event-ui
+version: 1.0.0
+
+screen:
+  name: EditEventPage
+  route: /app/events/:id/edit
+  platform: ionic-angular
+
+behavior:
+  - load current event by id
+  - patch form with current values
+  - load calendars and tags lookups
+  - submit updates via PUT

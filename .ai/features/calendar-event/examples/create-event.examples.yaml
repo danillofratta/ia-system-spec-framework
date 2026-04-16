@@ -1,0 +1,18 @@
+examples:
+  - name: create_success
+    input:
+      calendarId: "11111111-1111-1111-1111-111111111111"
+      title: "Meeting"
+      eventDate: "2026-04-15"
+      tagIds: []
+    expected:
+      success: true
+
+  - name: missing_calendar
+    input:
+      calendarId: "99999999-9999-9999-9999-999999999999"
+      title: "Meeting"
+      eventDate: "2026-04-15"
+    expected:
+      success: false
+      code: "CALENDAR_NOT_FOUND"

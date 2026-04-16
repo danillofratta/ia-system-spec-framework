@@ -1,0 +1,7 @@
+examples:
+  - name: menu_contains_core_features
+    expected:
+      routes:
+        - /app/events
+        - /app/calendars
+        - /app/tags

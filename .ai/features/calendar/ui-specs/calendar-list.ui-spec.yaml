@@ -1,0 +1,16 @@
+feature: calendar-list-ui
+version: 1.0.0
+
+screen:
+  name: CalendarListPage
+  route: /app/calendars
+  platform: ionic-angular
+
+filters:
+  - search
+
+behavior:
+  - load paged calendars from API
+  - allow search filter
+  - allow previous and next page navigation
+  - show edit and delete actions

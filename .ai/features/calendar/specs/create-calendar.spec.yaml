@@ -1,0 +1,21 @@
+feature: calendar
+action: create
+version: 1.0.0
+
+summary: >
+  Creates a new calendar.
+
+input:
+  name: string
+  description: string?
+  isActive: bool?
+
+rules:
+  - calendar name is required
+  - calendar name max length is 100
+  - calendar name must be unique
+
+errors:
+  - INVALID_NAME
+  - NAME_TOO_LONG
+  - DUPLICATE_CALENDAR_NAME

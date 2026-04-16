@@ -1,0 +1,12 @@
+feature: edit-calendar-ui
+version: 1.0.0
+
+screen:
+  name: EditCalendarPage
+  route: /app/calendars/:id/edit
+  platform: ionic-angular
+
+behavior:
+  - load current calendar by id
+  - patch form with current values
+  - submit updates via PUT

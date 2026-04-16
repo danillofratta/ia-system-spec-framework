@@ -1,0 +1,12 @@
+feature: calendar-event
+action: delete
+version: 1.0.0
+
+input:
+  id: guid
+
+rules:
+  - event must exist
+
+errors:
+  - EVENT_NOT_FOUND

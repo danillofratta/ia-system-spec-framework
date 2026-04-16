@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Bundles / generated artifacts
+*.log
+
+# Backend / frontend build outputs
+bin/
+obj/
+dist/
+build/
+node_modules/

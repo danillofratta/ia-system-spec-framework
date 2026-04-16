@@ -1,0 +1,18 @@
+feature: event-list-ui
+version: 1.0.0
+
+screen:
+  name: EventListPage
+  route: /app/events
+  platform: ionic-angular
+
+filters:
+  - search
+  - calendarId
+
+behavior:
+  - load paged events from API
+  - allow search filter
+  - allow filter by calendar
+  - allow previous and next page navigation
+  - show edit and delete actions
